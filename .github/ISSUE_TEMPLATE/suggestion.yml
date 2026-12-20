@@ -1,0 +1,59 @@
+name: Suggestion
+description: Propose a feature, change or improvement
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: mod
+    attributes:
+      label: Which mod?
+      description: Pick the mod this suggestion is for.
+      options:
+        - TickMender
+        - Mob Grindworks
+        - Keybind Overrides
+        - Accessories Remastered
+        - Artifacts Remastered
+        - Unified Xaero Worldmap
+        - Obscura's Panoramica
+        - End Eyes Organizer
+        - Player Gravestones
+        - Omni Hopper
+        - Anvil Disenchanting
+        - Stackable Enchanted Books
+        - BetterEnd Remastered
+        - BetterNether Remastered
+        - BCLib Remastered
+        - WorldWeaver Remastered
+        - Replay Mod Remastered
+        - Obscura's Eye
+        - Nytheria Scaling
+        - Nytheria Quests
+        - Nytheria Plushies
+        - QuestBridge
+        - Sporran
+        - Item Extractor
+        - Force Item Chrazy
+        - Xaero Icon Fix
+        - Polybind
+        - Enchanter's Toolkit
+        - Player Difficulty
+        - HungerDial
+        - Immersive Boss Bars
+        - Other / not listed
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to see?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would it help?
+      description: What problem does it solve or what does it make better?
+  - type: textarea
+    id: alt
+    attributes:
+      label: Alternatives or extra context
