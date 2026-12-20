@@ -1,0 +1,81 @@
+name: Bug report
+description: Something is broken or crashing
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: mod
+    attributes:
+      label: Which mod?
+      description: Pick the mod this report is about.
+      options:
+        - TickMender
+        - Mob Grindworks
+        - Keybind Overrides
+        - Accessories Remastered
+        - Artifacts Remastered
+        - Unified Xaero Worldmap
+        - Obscura's Panoramica
+        - End Eyes Organizer
+        - Player Gravestones
+        - Omni Hopper
+        - Anvil Disenchanting
+        - Stackable Enchanted Books
+        - BetterEnd Remastered
+        - BetterNether Remastered
+        - BCLib Remastered
+        - WorldWeaver Remastered
+        - Replay Mod Remastered
+        - Obscura's Eye
+        - Nytheria Scaling
+        - Nytheria Quests
+        - Nytheria Plushies
+        - QuestBridge
+        - Sporran
+        - Item Extractor
+        - Force Item Chrazy
+        - Xaero Icon Fix
+        - Polybind
+        - Enchanter's Toolkit
+        - Player Difficulty
+        - HungerDial
+        - Immersive Boss Bars
+        - Other / not listed
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Describe the bug and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. ...\n2. ...\n3. ..."
+    validations:
+      required: true
+  - type: input
+    id: mc
+    attributes:
+      label: Minecraft version and loader
+      placeholder: "1.21.1 NeoForge 21.1.x / Fabric 0.x"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Mod version
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or crash report
+      description: Paste latest.log or the crash report, or link it via mclo.gs.
+      render: shell
+  - type: textarea
+    id: other
+    attributes:
+      label: Other mods or notes
