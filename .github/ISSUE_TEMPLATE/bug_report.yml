@@ -22,6 +22,7 @@ body:
         - "End Eyes Organizer"
         - "Enchanter's Toolkit"
         - "Everyone's Loot"
+        - "DontCrashTom Fixes for Tom's Simple Storage"
         - "Force Item Chrazy"
         - "FramedBlocks Fabric"
         - "Glintsmith"
@@ -29,6 +30,8 @@ body:
         - "Immersive Boss Bars"
         - "Item Extractor"
         - "Keybind Overrides"
+        - "Less Logging"
+        - "Mandalas GUI x Nytheria"
         - "Mob Grindworks"
         - "Nytheria (modpack)"
         - "Nytheria Compat"
@@ -55,6 +58,7 @@ body:
         - "Wayfarer's Welcome"
         - "WorldWeaver Remastered"
         - "Xaero Icon Fix"
+        - "Xaero's Missing Icons"
         - "Other / not listed"
     validations:
       required: true
