@@ -9,38 +9,53 @@ body:
       description: Pick the mod this suggestion is for.
       options:
         - "-- Choose a mod --"
-        - TickMender
-        - Mob Grindworks
-        - Keybind Overrides
-        - Accessories Remastered
-        - Artifacts Remastered
-        - Unified Xaero Worldmap
-        - Obscura's Panoramica
-        - End Eyes Organizer
-        - Player Gravestones
-        - Omni Hopper
-        - Anvil Disenchanting
-        - Stackable Enchanted Books
-        - BetterEnd Remastered
-        - BetterNether Remastered
-        - BCLib Remastered
-        - WorldWeaver Remastered
-        - Replay Mod Remastered
-        - Obscura's Eye
-        - Nytheria Scaling
-        - Nytheria Quests
-        - Nytheria Plushies
-        - QuestBridge
-        - Sporran
-        - Item Extractor
-        - Force Item Chrazy
-        - Xaero Icon Fix
-        - Polybind
-        - Enchanter's Toolkit
-        - Player Difficulty
-        - HungerDial
-        - Immersive Boss Bars
-        - Other / not listed
+        - "Accessories Remastered"
+        - "Anvil Disenchanting"
+        - "Artifacts Remastered"
+        - "BCLib Remastered"
+        - "BetterEnd Remastered"
+        - "BetterNether Remastered"
+        - "Dragon Mounts Fabric"
+        - "Dynamic Lighting"
+        - "EMI Remastered"
+        - "Effortless Building Expanded"
+        - "End Eyes Organizer"
+        - "Enchanter's Toolkit"
+        - "Everyone's Loot"
+        - "Force Item Chrazy"
+        - "FramedBlocks Fabric"
+        - "Glintsmith"
+        - "HungerDial"
+        - "Immersive Boss Bars"
+        - "Item Extractor"
+        - "Keybind Overrides"
+        - "Mob Grindworks"
+        - "Nytheria (modpack)"
+        - "Nytheria Compat"
+        - "Nytheria Plushies"
+        - "Nytheria Quests"
+        - "Nytheria Scaling"
+        - "Obscura's Eye"
+        - "Obscura's Panoramica"
+        - "Omni Hopper"
+        - "Open Parties and Claims: Team Claims"
+        - "Player Difficulty"
+        - "Player Gravestones"
+        - "Polybind"
+        - "QuestBridge"
+        - "Replay Mod Remastered"
+        - "Simple Storage Remastered"
+        - "Sporran"
+        - "Stackable Enchanted Books"
+        - "Stellar View Remastered"
+        - "TickMender"
+        - "Unified Xaero Worldmap"
+        - "Wayfarer's Compat"
+        - "Wayfarer's Journal (resource packs)"
+        - "Wayfarer's Welcome"
+        - "WorldWeaver Remastered"
+        - "Xaero Icon Fix"
+        - "Other / not listed"
     validations:
       required: true
   - type: textarea
