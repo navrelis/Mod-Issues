@@ -8,6 +8,7 @@ body:
       label: Which mod?
       description: Pick the mod this suggestion is for.
       options:
+        - "-- Choose a mod --"
         - TickMender
         - Mob Grindworks
         - Keybind Overrides
